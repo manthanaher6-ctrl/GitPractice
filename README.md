@@ -1,3 +1,4 @@
+
 # My Git Practice
 
 ## About
@@ -15,3 +16,10 @@ This is my first Git and GitHub practice project.
 - Git
 - GitHub
 - VS Code
+
+## New Learning
+- Understanding Git Branch
+- Creating New Branch
+- Switching Branch
+- Merging Branch
+
