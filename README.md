@@ -22,4 +22,6 @@ This is my first Git and GitHub practice project.
 - Creating New Branch
 - Switching Branch
 - Merging Branch
-
+## Pull Request Learning
+- Understanding Pull Requests
+- Learning Code Review
